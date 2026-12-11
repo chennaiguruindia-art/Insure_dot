@@ -61,31 +61,14 @@
         .brand-logo {
             display: inline-flex;
             align-items: center;
-            gap: .65rem;
             text-decoration: none;
         }
 
-        .brand-badge {
-            width: 2.5rem;
-            height: 2.5rem;
-            border-radius: .75rem;
-            background: linear-gradient(135deg, #0ea5e9, #10b981);
-            color: #fff;
-            display: grid;
-            place-items: center;
-            font-size: 1.2rem;
-            box-shadow: 0 8px 18px rgba(16, 185, 129, .24);
-        }
-
-        .brand-title {
-            font-weight: 800;
-            font-size: 1.28rem;
-            letter-spacing: -.02em;
-            color: #0c4a5a;
-        }
-
-        .brand-title span {
-            color: #10b981;
+        .brand-logo-image {
+            display: block;
+            width: 10rem;
+            max-width: 42vw;
+            height: auto;
         }
 
         .nav-link-clean {
@@ -276,11 +259,7 @@
     <nav class="navbar navbar-expand-lg navbar-insuredot sticky-top">
         <div class="container position-relative">
             <a class="brand-logo" href="{{ auth()->check() ? (auth()->user()->hasCompletedKyc() ? route('insurance.home') : route('onboarding.kyc')) : route('home') }}">
-                <span class="brand-badge"><i class="bi bi-shield-check"></i></span>
-                <span class="d-flex flex-column lh-1">
-                    <span class="brand-title">Insure<span>Dot</span></span>
-                    <small class="text-muted fw-semibold mt-1" style="font-size: .68rem; letter-spacing: .04em;">FUTURE SECURE</small>
-                </span>
+                <img class="brand-logo-image" src="{{ asset('images/logo/logo-transparent.png') }}" alt="InsureDot — Future Secure">
             </a>
 
             <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
@@ -397,11 +376,7 @@
             <div class="row g-4 pb-4 border-bottom border-primary border-opacity-10">
                 <div class="col-lg-3">
                     <div class="brand-logo mb-3">
-                        <span class="brand-badge"><i class="bi bi-shield-check"></i></span>
-                        <span class="d-flex flex-column lh-1">
-                            <span class="brand-title">Insure<span>Dot</span></span>
-                            <small class="text-muted fw-semibold mt-1" style="font-size: .68rem;">FUTURE SECURE</small>
-                        </span>
+                        <img class="brand-logo-image" src="{{ asset('images/logo/logo-transparent.png') }}" alt="InsureDot — Future Secure">
                     </div>
                     <div class="fw-bold small mb-1" style="color: #0c3547;">Vision</div>
                     <p class="small mb-0" style="color: #3a5a6c;">Our Vision Is To Become The Most Trusted General Insurer For A Transforming India.</p>
